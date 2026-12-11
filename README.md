@@ -15,7 +15,9 @@ building a DevOps foundation in public</p>
 
 Electronics and communications engineer (B.Sc., October 6 University, 2025). I work on fiber-to-the-home
 deployment as a site engineer at Telecom Egypt: fiber installation, splicing, testing and cabinet handover
-across districts in Sheikh Zayed.
+across the districts I am assigned to.
+
+**Toolbox:** OTDR testing, fusion splicing, optical power meter, fibre pulling and cabinet handover, AutoCAD for as-built and shop drawings. On the DevOps side: Linux, Bash, Git, Docker.
 
 Outside the field work I am building a DevOps foundation the practical way: Linux, Bash, Git, Docker, then
 CI/CD and cloud. Everything in these repositories is practice I wrote and ran myself. It is my learning
