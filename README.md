@@ -2,8 +2,9 @@
 
 <h1>Ahmed Khodary</h1>
 
-<p><strong>Electronics &amp; Communications Engineer</strong> · FTTH Site Engineer at Telecom Egypt<br>
-building a DevOps foundation in public</p>
+<p><strong>Electronics &amp; Communications Engineer</strong> · DevOps &amp; Cloud<br>
+DevOps diploma, Digital Egypt Pioneers Initiative (DEPI, MCIT) · building a cloud foundation in public<br>
+FTTH site engineer at Telecom Egypt by day</p>
 
 <p><a href="https://www.linkedin.com/in/ahmed-khodary1/">LinkedIn</a> · <a href="mailto:ahmedkhodary661@gmail.com">Email</a></p>
 
@@ -11,19 +12,11 @@ building a DevOps foundation in public</p>
 
 ---
 
-## About me
+## What I am working towards
 
-Electronics and communications engineer (B.Sc., October 6 University, 2025). I work on fiber-to-the-home
-deployment as a site engineer at Telecom Egypt: fiber installation, splicing, testing and cabinet handover
-across the districts I am assigned to.
+DevOps and cloud. I finished the DevOps track of the Digital Egypt Pioneers Initiative (DEPI, MCIT) in 2025, and since then I have been going deeper in public: Linux, Bash, Git, Docker, then CI/CD, Kubernetes and one cloud provider. Everything in these repositories is practice I wrote and ran myself. It is a learning path, not production experience, and I say so in every repo.
 
-**Toolbox:** OTDR testing, fusion splicing, optical power meter, fibre pulling and cabinet handover, AutoCAD for as-built and shop drawings. On the DevOps side: Linux, Bash, Git, Docker.
-
-Outside the field work I am building a DevOps foundation the practical way: Linux, Bash, Git, Docker, then
-CI/CD and cloud. Everything in these repositories is practice I wrote and ran myself. It is my learning
-path, not production experience, and I say so in every repo.
-
-## What I am learning now
+## Where I am now
 
 | Area | Where I am |
 | --- | --- |
@@ -31,7 +24,13 @@ path, not production experience, and I say so in every repo.
 | **Bash** | Scripts for automation: variables, loops, conditions, functions, grep / awk / sed |
 | **Git & GitHub** | Branching, commits that read well, repository structure people can follow |
 | **Docker** | Images, Dockerfiles, multi-stage builds, Compose |
-| **Next** | CI/CD with GitHub Actions, then Terraform and one cloud provider |
+| **Next** | CI/CD with GitHub Actions, then Kubernetes in depth, then Terraform and one cloud provider |
+
+## Day job
+
+Electronics and communications engineer (B.Sc., October 6 University, 2025). I work on fiber-to-the-home deployment as a site engineer at Telecom Egypt: fiber installation, splicing, testing and cabinet handover across the districts I am assigned to. It is field engineering, and it is where the habit of working carefully with systems comes from.
+
+**Toolbox:** OTDR testing, fusion splicing, optical power meter, fibre pulling and cabinet handover, AutoCAD for as-built and shop drawings. On the DevOps side: Linux, Bash, Git, Docker.
 
 ## Repositories
 
@@ -43,8 +42,7 @@ path, not production experience, and I say so in every repo.
 
 ## How I work in these repos
 
-Every repo README answers the same four questions, because that is what shows how I think and not just
-what I typed:
+Every repo README answers the same four questions, because that is what shows how I think and not just what I typed:
 
 1. **Goal** of the exercise
 2. **Steps** I ran, in order
@@ -55,10 +53,11 @@ Commits are small and named after what changed, so the history reads as the lear
 
 ## Background
 
+- **DevOps trainee**, Digital Egypt Pioneers Initiative (DEPI, MCIT) — 2025
 - **Site Engineer**, Telecom Egypt (2026 – present) — FTTH deployment
 - **FTTH Site Engineer**, ALSAFA Advanced Systems (2026) — fiber installation, splicing, testing, handover
-- **DevOps trainee**, Digital Egypt Pioneers Initiative (DEPI, MCIT) — 2025
 - **Intern**, Nokia (2024) — telecom systems and enterprise networking
+- **B.Sc. Electronics and Communications Engineering**, October 6 University — 2025
 
 ## Contact
 
@@ -70,9 +69,8 @@ Commits are small and named after what changed, so the history reads as the lear
 
 ## بالعربي
 
-أنا أحمد خضري، مهندس اتصالات وإلكترونيات (بكالوريوس 2025، جامعة 6 أكتوبر)، أعمل حاليًا مهندس تنفيذ FTTH
-في المصرية للاتصالات. ببني أساس عملي في الـ DevOps بالترتيب: لينكس، باش، جيت، دوكر، وبعدها الـ CI/CD
-والكلاود.
+أنا أحمد خضري، مهندس اتصالات وإلكترونيات (بكالوريوس 2025، جامعة 6 أكتوبر). خلصت مسار الـ DevOps في مبادرة رواد مصر الرقمية (DEPI - وزارة الاتصالات) سنة 2025، وبكمل بعده على نفس الطريق: لينكس، باش، جيت، دوكر، وبعدها الـ CI/CD والكوبرنيتس والكلاود.
 
-كل المستودعات اللي فوق تمارين وشغل كتبته وشغلته بنفسي. مش خبرة إنتاجية، دي طريقة بتعلم بيها، وكل مستودع
-فيه: الهدف، الخطوات، المشاكل اللي قابلتني، واللي اتعلمته.
+شغلي الحالي مهندس تنفيذ FTTH في المصرية للاتصالات، وده اللي بيديني عادة الشغل المنظم مع الأنظمة.
+
+كل المستودعات اللي فوق تمارين وشغل كتبته وشغلته بنفسي. مش خبرة إنتاجية، دي طريقة بتعلم بيها، وكل مستودع فيه: الهدف، الخطوات، المشاكل اللي قابلتني، واللي اتعلمته.
